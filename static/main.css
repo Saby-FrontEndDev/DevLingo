@@ -1,0 +1,54 @@
+/* 1. TIPOGRAFIA */
+/* Usiamo un font "Monospaziato" (tipo macchina da scrivere) per i titoli delle card */
+/* Fa molto "Hacker/Developer style" */
+.font-tech {
+    font-family: 'Roboto Mono', monospace;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #f8f9fa; /* Grigio chiarissimo, riposante per gli occhi */
+}
+
+/* 2. LA BARRA DI RICERCA */
+.search-box input {
+    border-radius: 50px; /* La rende ovale, molto moderno */
+    border: 2px solid #e9ecef;
+    padding: 15px 25px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05); /* Ombra leggerissima */
+    transition: all 0.3s ease; /* Animazione fluida */
+}
+
+/* Quando clicchi nella barra, si "illumina" */
+.search-box input:focus {
+    border-color: #0d6efd; /* Blu Bootstrap */
+    box-shadow: 0 0 0 4px rgba(13, 110, 253, 0.2); /* Alone blu */
+    outline: none;
+}
+
+/* 3. LE CARD (Le tessere) */
+.term-card {
+    background: white;
+    border-radius: 16px; /* Angoli molto stondati */
+    padding: 25px;
+    height: 100%; /* Forza tutte le card alla stessa altezza */
+    border: 1px solid rgba(0,0,0,0.05);
+    /* L'ombra è il segreto del design moderno */
+    box-shadow: 0 2px 15px rgba(0,0,0,0.05); 
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+/* Effetto Hover: quando passi il mouse, la card sale leggermente */
+.term-card:hover {
+    transform: translateY(-5px); /* Sposta su di 5 pixel */
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1); /* L'ombra diventa più grande (sembra più alta) */
+    border-color: #0d6efd; /* Bordo blu */
+}
+
+.category-badge {
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-weight: 800;
+    color: #adb5bd;
+}
